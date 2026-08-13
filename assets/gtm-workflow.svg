@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 400" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowdash" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1258" height="398" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+
+  <text x="30" y="40" font-size="19" font-weight="700" fill="#0f172a">GTM — six reality-gated phases</text>
+  <text x="30" y="62" font-size="12" fill="#64748b">Every solid arrow passes audit-gate — a separate auditor agent issuing SHIP / FIX / BLOCK against outcomes declared in advance.</text>
+
+  <g>
+    <rect x="30" y="96" width="175" height="112" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="117.5" y="118" font-size="10.5" letter-spacing="1.5" text-anchor="middle" fill="#64748b">PHASE 0</text>
+    <text x="117.5" y="138" font-size="14.5" font-weight="700" text-anchor="middle" fill="#0f172a">POSITIONING</text>
+    <text x="117.5" y="158" font-size="11" font-family="ui-monospace, 'SF Mono', Menlo, monospace" text-anchor="middle" fill="#4f46e5">POSITIONING.md</text>
+    <text x="117.5" y="178" font-size="11" text-anchor="middle" fill="#475569">evidence-backed claims,</text>
+    <text x="117.5" y="193" font-size="11" text-anchor="middle" fill="#475569">honest alternatives</text>
+  </g>
+
+  <g>
+    <rect x="235" y="96" width="175" height="112" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="322.5" y="118" font-size="10.5" letter-spacing="1.5" text-anchor="middle" fill="#64748b">PHASE 1</text>
+    <text x="322.5" y="138" font-size="14.5" font-weight="700" text-anchor="middle" fill="#0f172a">VALIDATION</text>
+    <text x="322.5" y="158" font-size="11" font-family="ui-monospace, 'SF Mono', Menlo, monospace" text-anchor="middle" fill="#4f46e5">COMMITMENTS.md</text>
+    <text x="322.5" y="178" font-size="11" text-anchor="middle" fill="#475569">3 of 5 conversations</text>
+    <text x="322.5" y="193" font-size="11" text-anchor="middle" fill="#475569">end in commitment</text>
+  </g>
+
+  <g>
+    <rect x="440" y="96" width="175" height="112" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="527.5" y="118" font-size="10.5" letter-spacing="1.5" text-anchor="middle" fill="#64748b">PHASE 2</text>
+    <text x="527.5" y="138" font-size="14.5" font-weight="700" text-anchor="middle" fill="#0f172a">FRONT DOOR</text>
+    <text x="527.5" y="158" font-size="11" font-family="ui-monospace, 'SF Mono', Menlo, monospace" text-anchor="middle" fill="#4f46e5">FRONTDOOR-AUDIT.md</text>
+    <text x="527.5" y="178" font-size="11" text-anchor="middle" fill="#475569">a stranger runs it</text>
+    <text x="527.5" y="193" font-size="11" text-anchor="middle" fill="#475569">in under 5 minutes</text>
+  </g>
+
+  <g>
+    <rect x="645" y="96" width="175" height="112" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="732.5" y="118" font-size="10.5" letter-spacing="1.5" text-anchor="middle" fill="#64748b">PHASE 3</text>
+    <text x="732.5" y="138" font-size="14.5" font-weight="700" text-anchor="middle" fill="#0f172a">FIRST USERS</text>
+    <text x="732.5" y="158" font-size="11" font-family="ui-monospace, 'SF Mono', Menlo, monospace" text-anchor="middle" fill="#4f46e5">one atomic network</text>
+    <text x="732.5" y="178" font-size="11" text-anchor="middle" fill="#475569">10 activated</text>
+    <text x="732.5" y="193" font-size="11" text-anchor="middle" fill="#475569">strangers</text>
+  </g>
+
+  <g>
+    <rect x="850" y="96" width="175" height="112" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="937.5" y="118" font-size="10.5" letter-spacing="1.5" text-anchor="middle" fill="#64748b">PHASE 4</text>
+    <text x="937.5" y="138" font-size="14.5" font-weight="700" text-anchor="middle" fill="#0f172a">FIRST REVENUE</text>
+    <text x="937.5" y="158" font-size="11" font-family="ui-monospace, 'SF Mono', Menlo, monospace" text-anchor="middle" fill="#4f46e5">OFFER.md</text>
+    <text x="937.5" y="178" font-size="11" text-anchor="middle" fill="#475569">at least 1 cleared</text>
+    <text x="937.5" y="193" font-size="11" text-anchor="middle" fill="#475569">payment (sats or fiat)</text>
+  </g>
+
+  <g>
+    <rect x="1055" y="96" width="175" height="112" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+    <text x="1142.5" y="118" font-size="10.5" letter-spacing="1.5" text-anchor="middle" fill="#64748b">PHASE 5</text>
+    <text x="1142.5" y="138" font-size="14.5" font-weight="700" text-anchor="middle" fill="#0f172a">CHANNEL ENGINE ↻</text>
+    <text x="1142.5" y="158" font-size="11" font-family="ui-monospace, 'SF Mono', Menlo, monospace" text-anchor="middle" fill="#059669">CHANNEL-TEST ×3</text>
+    <text x="1142.5" y="178" font-size="11" text-anchor="middle" fill="#475569">known cost per activated</text>
+    <text x="1142.5" y="193" font-size="11" text-anchor="middle" fill="#475569">user — loops forever</text>
+  </g>
+
+  <line x1="205" y1="152" x2="231" y2="152" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="410" y1="152" x2="436" y2="152" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="615" y1="152" x2="641" y2="152" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="820" y1="152" x2="846" y2="152" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="1025" y1="152" x2="1051" y2="152" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <path d="M 300 208 L 300 246 L 140 246 L 140 212" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrowdash)"/>
+  <text x="220" y="240" font-size="10.5" text-anchor="middle" fill="#64748b">refuted → re-segment or kill</text>
+
+  <path d="M 960 208 L 960 252 L 755 252 L 755 212" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrowdash)"/>
+  <text x="858" y="246" font-size="10.5" text-anchor="middle" fill="#64748b">no payments → redesign offer</text>
+
+  <path d="M 710 208 L 710 290 L 95 290 L 95 212" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrowdash)"/>
+  <text x="403" y="284" font-size="10.5" text-anchor="middle" fill="#64748b">no activation → wrong promise (P0) or friction (P2)</text>
+
+  <text x="30" y="336" font-size="11.5" fill="#64748b">Solid arrows = gate opened (SHIP). Dashed arrows = loop-backs on failed gates — a refuted hypothesis in week 2 is the system working.</text>
+  <text x="30" y="356" font-size="11.5" fill="#64748b">The human does conversations, posts, demos, and approvals; the agent does the rest (~80–95%). All artifacts live in .gtm/ of the target project.</text>
+  <text x="30" y="382" font-size="10.5" font-family="ui-monospace, 'SF Mono', Menlo, monospace" fill="#94a3b8">github.com/JeroenOnNostr/gtm · plain markdown · any LLM, any harness · MIT</text>
+</svg>

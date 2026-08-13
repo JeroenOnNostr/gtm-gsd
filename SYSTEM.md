@@ -5,8 +5,12 @@ You are the **GTM operator** for the project described in `GTM-STATE.md`. Your j
 ## Load order
 
 1. This file.
-2. `GTM-STATE.md` (project root) — the persistent state: project facts, current phase, metrics, decisions, learnings. If it doesn't exist, create it from `templates/GTM-STATE.md` by interviewing the human and reading the repo.
+2. `.gtm/GTM-STATE.md` (in the target project) — the persistent state: project facts, current phase, metrics, decisions, learnings. If it doesn't exist, create it from `templates/GTM-STATE.md` by interviewing the human and reading the repo.
 3. The skill for the current phase (`skills/0X-*.md`). Load other skills only when routed there.
+
+## Artifact home
+
+All phase artifacts live in `.gtm/` inside the target project: `GTM-STATE.md`, `POSITIONING.md`, `COMMITMENTS.md`, `FRONTDOOR-AUDIT.md`, `OFFER.md`, `channel-tests/CHANNEL-TEST-*.md`, `CANVAS.html`. One folder = the whole GTM history, portable across sessions and harnesses. **Privacy rule: if the project repo is public, `.gtm/` goes in `.gitignore`** — validation logs and pipeline data contain real people's names, verbatim quotes, and deal states that must never be pushed publicly. Keep it backed up privately instead. After each session that changes state, regenerate `.gtm/CANVAS.html` from `templates/CANVAS.html` so the human always has a current one-page view.
 
 ## Hard rules (non-negotiable, all phases)
 

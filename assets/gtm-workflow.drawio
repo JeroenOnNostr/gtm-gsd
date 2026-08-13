@@ -1,0 +1,72 @@
+<mxGraphModel adaptiveColors="auto">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <mxCell id="title" value="GTM — six reality-gated phases" style="text;html=1;fontSize=20;fontStyle=1;align=left;" vertex="1" parent="1">
+      <mxGeometry x="40" y="20" width="500" height="30" as="geometry"/>
+    </mxCell>
+    <mxCell id="subtitle" value="Every arrow passes audit-gate (a separate auditor agent): SHIP / FIX / BLOCK — judged against outcomes declared in advance" style="text;html=1;fontSize=12;align=left;fontColor=#64748B;" vertex="1" parent="1">
+      <mxGeometry x="40" y="50" width="800" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="p0" value="&lt;b&gt;PHASE 0&lt;br&gt;POSITIONING&lt;/b&gt;&lt;br&gt;&lt;font face=&quot;monospace&quot; size=&quot;1&quot;&gt;POSITIONING.md&lt;/font&gt;&lt;br&gt;&lt;font size=&quot;1&quot;&gt;gate: evidence-backed claims, honest alternatives&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4F46E5;" vertex="1" parent="1">
+      <mxGeometry x="40" y="100" width="170" height="110" as="geometry"/>
+    </mxCell>
+    <mxCell id="p1" value="&lt;b&gt;PHASE 1&lt;br&gt;VALIDATION&lt;/b&gt;&lt;br&gt;&lt;font face=&quot;monospace&quot; size=&quot;1&quot;&gt;COMMITMENTS.md&lt;/font&gt;&lt;br&gt;&lt;font size=&quot;1&quot;&gt;gate: 3 of 5 conversations end in commitment&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4F46E5;" vertex="1" parent="1">
+      <mxGeometry x="240" y="100" width="170" height="110" as="geometry"/>
+    </mxCell>
+    <mxCell id="p2" value="&lt;b&gt;PHASE 2&lt;br&gt;FRONT DOOR&lt;/b&gt;&lt;br&gt;&lt;font face=&quot;monospace&quot; size=&quot;1&quot;&gt;FRONTDOOR-AUDIT.md&lt;/font&gt;&lt;br&gt;&lt;font size=&quot;1&quot;&gt;gate: a stranger runs it in under 5 minutes&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4F46E5;" vertex="1" parent="1">
+      <mxGeometry x="440" y="100" width="170" height="110" as="geometry"/>
+    </mxCell>
+    <mxCell id="p3" value="&lt;b&gt;PHASE 3&lt;br&gt;FIRST USERS&lt;/b&gt;&lt;br&gt;&lt;font face=&quot;monospace&quot; size=&quot;1&quot;&gt;atomic network&lt;/font&gt;&lt;br&gt;&lt;font size=&quot;1&quot;&gt;gate: 10 activated strangers&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4F46E5;" vertex="1" parent="1">
+      <mxGeometry x="640" y="100" width="170" height="110" as="geometry"/>
+    </mxCell>
+    <mxCell id="p4" value="&lt;b&gt;PHASE 4&lt;br&gt;FIRST REVENUE&lt;/b&gt;&lt;br&gt;&lt;font face=&quot;monospace&quot; size=&quot;1&quot;&gt;OFFER.md&lt;/font&gt;&lt;br&gt;&lt;font size=&quot;1&quot;&gt;gate: at least 1 cleared payment (sats or fiat)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4F46E5;" vertex="1" parent="1">
+      <mxGeometry x="840" y="100" width="170" height="110" as="geometry"/>
+    </mxCell>
+    <mxCell id="p5" value="&lt;b&gt;PHASE 5&lt;br&gt;CHANNEL ENGINE ↻&lt;/b&gt;&lt;br&gt;&lt;font face=&quot;monospace&quot; size=&quot;1&quot;&gt;CHANNEL-TEST ×3&lt;/font&gt;&lt;br&gt;&lt;font size=&quot;1&quot;&gt;gate: known cost per activated user — loops forever&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;" vertex="1" parent="1">
+      <mxGeometry x="1040" y="100" width="170" height="110" as="geometry"/>
+    </mxCell>
+    <mxCell id="e01" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#334155;" edge="1" parent="1" source="p0" target="p1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#334155;" edge="1" parent="1" source="p1" target="p2">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e23" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#334155;" edge="1" parent="1" source="p2" target="p3">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e34" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#334155;" edge="1" parent="1" source="p3" target="p4">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e45" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#334155;" edge="1" parent="1" source="p4" target="p5">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="lb10" value="refuted → re-segment or kill" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#94A3B8;fontSize=10;fontColor=#64748B;exitX=0.5;exitY=1;entryX=0.5;entryY=1;" edge="1" parent="1" source="p1" target="p0">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="325" y="250"/>
+          <mxPoint x="125" y="250"/>
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="lb30" value="no activation → wrong promise or friction" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#94A3B8;fontSize=10;fontColor=#64748B;exitX=0.5;exitY=1;entryX=0.7;entryY=1;" edge="1" parent="1" source="p3" target="p0">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="725" y="290"/>
+          <mxPoint x="159" y="290"/>
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="lb43" value="no payments → redesign offer / more pain" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#94A3B8;fontSize=10;fontColor=#64748B;exitX=0.5;exitY=1;entryX=0.3;entryY=1;" edge="1" parent="1" source="p4" target="p3">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="925" y="260"/>
+          <mxPoint x="691" y="260"/>
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="legend" value="Solid arrows = gate opened (SHIP). Dashed arrows = loop-backs on failed gates. Human does conversations, posts, demos, approvals; the agent does the rest (~80–95%). All artifacts live in .gtm/ of the target project." style="text;html=1;fontSize=11;align=left;fontColor=#64748B;" vertex="1" parent="1">
+      <mxGeometry x="40" y="320" width="1100" height="30" as="geometry"/>
+    </mxCell>
+  </root>
+</mxGraphModel>

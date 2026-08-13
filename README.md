@@ -14,7 +14,22 @@ Engineers have GSD-grade process for code (phases, artifacts, quality gates, sub
 
 GTM is those three gaps, filled.
 
+## What it can do, in plain terms
+
+GTM is a step-by-step playbook your AI assistant follows to take a software project from "nobody uses this" to "people pay for this." It can:
+
+1. **Find the right words for your project** — mines your code, docs, and community for evidence, then writes what it is, who it's for, and what it replaces, in language those people instantly get. Hype words are banned; every claim needs a source.
+2. **Check that anyone actually wants it, before you waste months** — prepares five short casual conversations for you and scores the results honestly: only people giving time, reputation, or money count. Compliments count as failure.
+3. **Fix your front door** — verifies a stranger can understand and try the project in 5 minutes (link previews, README, license, install steps) and drafts the fixes.
+4. **Get your first 10 real users** — picks one small, tight community instead of "the whole internet," prepares personal invites and launch posts in that community's own voice, and scripts your one-on-one onboardings.
+5. **Get your first paying customer** — designs what to charge for (never the free protocol itself: hosting, support, convenience), sets a price, builds the outreach list, and writes the sales-call script. You follow the script; the math it tracks makes silence feel like statistics, not rejection.
+6. **Find the one channel that keeps working** — runs small, cheap experiments and measures what each new user actually cost.
+
+Two rails run through everything: the AI **never publishes, sends, or spends without your explicit OK**, and a second, independent auditor agent must sign off on each phase's *real-world results* before the next phase unlocks. You do the few genuinely human hours (conversations, demos, posting as yourself); the AI does the other ~80–90%.
+
 ## The system in one picture
+
+![GTM workflow — six reality-gated phases](assets/gtm-workflow.svg)
 
 ```
 Phase 0  POSITIONING    → POSITIONING.md      gate: every claim evidence-backed, alternatives honest
@@ -48,8 +63,8 @@ Model guidance: written for frontier-class models but contains no model-specific
 
 ## Quickstart
 
-1. Copy `templates/GTM-STATE.md` to your project root as `GTM-STATE.md`; fill in the header block (5 minutes).
-2. Tell your agent: *"Read gtm/SYSTEM.md and GTM-STATE.md. Run the current phase."*
+1. `mkdir .gtm && cp gtm/templates/GTM-STATE.md .gtm/GTM-STATE.md`; fill in the header block (5 minutes). All phase artifacts accumulate in `.gtm/` — one portable folder holding the whole GTM history, plus a generated `CANVAS.html` one-page overview. **Gitignore `.gtm/` if your repo is public** (it will contain real names, quotes, and pipeline data).
+2. Tell your agent: *"Read gtm/SYSTEM.md and .gtm/GTM-STATE.md. Run the current phase."*
 3. The agent routes to the right phase skill, produces the artifacts, and stops at every human-action checkpoint and approval gate.
 4. Exit a phase only when `skills/audit-gate.md` — run fresh — says SHIP.
 
@@ -68,7 +83,11 @@ skills/
   audit-gate.md               the verifier: E/C/O verdicts, SHIP/FIX/BLOCK — run separately
   channels-freedom-tech.md    Nostr/Bitcoin-native channel deck (swap for your ecosystem)
 templates/                    skeletons for every artifact the phases produce
+  CANVAS.html                 one-page visual overview of a project's GTM state (print to PDF)
+assets/                       workflow diagram (SVG + editable .drawio source)
 ```
+
+Per project, everything lands in a single `.gtm/` folder: the state file, every phase artifact, and a regenerated `CANVAS.html` — a one-page dashboard (phase progress, positioning, traction numbers, current gate, next actions) you can open in a browser or print to PDF.
 
 ## Provenance
 

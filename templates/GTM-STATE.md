@@ -1,6 +1,6 @@
 # GTM-STATE — <project name>
 
-<!-- The persistent state file. Lives in the project root. Updated at the end of every session. Append-mostly: never rewrite history. -->
+<!-- The persistent state file. Lives at .gtm/GTM-STATE.md in the target project (gitignore .gtm/ if the repo is public). Updated at the end of every session. Append-mostly: never rewrite history. -->
 
 ## Status
 - **Current phase:** 0 — Positioning
