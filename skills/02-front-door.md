@@ -23,6 +23,7 @@ Mechanical audit + fix: a motivated stranger must be able to discover, understan
 - [ ] Honest limitations/status section (early-stage candor builds trust here; absence of it reads as either naivety or spin).
 - [ ] A door to the community: chat link, npub, issues welcome note. For this scene: the project should have an npub, and releases should be announced from it.
 - [ ] Contact/maintainer identity visible (anonymous is fine; *unreachable* is not).
+- [ ] **Anti-slop check:** no public surface pattern-matches to generated-site tropes. Concrete markers, any of which fails the check: generic gradient hero with abstract blob art · emoji feature grids · testimonial/logo cards with no verifiable names · superlative copy with no numbers ("blazingly fast", "enterprise-grade") · default favicon/OG image left in place · stock section order that reads template-first, content-second. An obviously-AI site signals "the maker doesn't sweat details" — for infrastructure software that is fatal, and **no standalone site is better than a generic one**: fall back to a great README and add a page only when a specific job demands it (e.g., a comparison page owning a search intent), built with human design judgment.
 
 ## Fix pass
 Agent drafts all fixes (README rewrite using POSITIONING.md, OG tags, quickstart, LICENSE recommendation — human picks the license, that's a legal choice). Human approves and merges. Infra fixes (403s, prerendering) get a concrete recipe, not a vague recommendation.

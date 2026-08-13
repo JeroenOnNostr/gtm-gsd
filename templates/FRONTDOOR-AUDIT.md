@@ -16,6 +16,7 @@
 | T1 | Honest limitations/status section | | | |
 | T2 | Community door: chat / npub / issues-welcome | | | |
 | T3 | Maintainer reachable | | | |
+| T4 | Anti-slop: no generated-site tropes (gradient-blob hero, emoji grids, unverifiable testimonials, no-number superlatives, default favicon/OG) | | | |
 
 ## Stranger tests
 - Fresh agent, public URL only → activation/hello-world in <5 min: PASS/FAIL — stumbles:
