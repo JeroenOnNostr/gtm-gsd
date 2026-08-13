@@ -1,4 +1,4 @@
-# GTM-GSD — WORKFLOW
+# GTM — WORKFLOW
 
 Six phases. Each defines: goal, entry, work, artifacts, **exit gate** (observable reality, declared in advance), and loop-back rule. Gates are judged by `skills/audit-gate.md` run separately — never by the actor.
 

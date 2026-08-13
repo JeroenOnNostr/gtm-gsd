@@ -1,4 +1,4 @@
-# GTM-GSD
+# GTM
 
 **GSD-grade discipline for getting users and paying customers.** A phase-gated, artifact-producing marketing & sales workflow for software engineers who are skilled with AI and clueless about marketing — tuned for open-source / protocol-level projects.
 
@@ -12,7 +12,7 @@ Engineers have GSD-grade process for code (phases, artifacts, quality gates, sub
 2. **No reality gates** — nothing verifies against signups/analytics/payments before advancing.
 3. **No OSS/dev-native funnel** — everything assumes SaaS landing pages and email lists, not READMEs, relays, and Show HN.
 
-GTM-GSD is those three gaps, filled.
+GTM is those three gaps, filled.
 
 ## The system in one picture
 
@@ -38,7 +38,7 @@ The system is a directory of markdown. "Installing" means: get `SYSTEM.md` into 
 
 | Harness | How |
 |---|---|
-| **Claude Code** | Copy `gtm-gsd/` into the project. Add one line to `CLAUDE.md`: `For marketing/GTM work, read gtm-gsd/SYSTEM.md first and follow it.` Optionally symlink `skills/` entries into `.claude/skills/` (each file works as a skill body). |
+| **Claude Code** | Copy `gtm/` into the project. Add one line to `CLAUDE.md`: `For marketing/GTM work, read gtm/SYSTEM.md first and follow it.` Optionally symlink `skills/` entries into `.claude/skills/` (each file works as a skill body). |
 | **Cursor / Codex / any repo-reading agent** | Copy the directory into the repo; point rules/AGENTS.md at `SYSTEM.md` the same way. |
 | **Hermes-style agent (SOUL.md + skill library)** | Append `SYSTEM.md` to the agent's SOUL; drop `skills/*.md` into its skill library; put `templates/` where the agent keeps working files. |
 | **OpenCLAW / gateway agent teams** | `SYSTEM.md` is the team's system prompt; assign `skills/audit-gate.md` to a *different* agent than the one doing the phase work (the separation is the point). |
@@ -49,7 +49,7 @@ Model guidance: written for frontier-class models but contains no model-specific
 ## Quickstart
 
 1. Copy `templates/GTM-STATE.md` to your project root as `GTM-STATE.md`; fill in the header block (5 minutes).
-2. Tell your agent: *"Read gtm-gsd/SYSTEM.md and GTM-STATE.md. Run the current phase."*
+2. Tell your agent: *"Read gtm/SYSTEM.md and GTM-STATE.md. Run the current phase."*
 3. The agent routes to the right phase skill, produces the artifacts, and stops at every human-action checkpoint and approval gate.
 4. Exit a phase only when `skills/audit-gate.md` — run fresh — says SHIP.
 
