@@ -46,8 +46,20 @@ Phases and gates are specified in `WORKFLOW.md`. Summary:
 
 1. Read state → say in one sentence where the project is and what this session moves.
 2. Do the phase work per its skill. Batch questions to the human; don't drip.
-3. Anything needing human action goes on a checklist with everything prepared (scripts, drafts, lists) so the human action is execution, not thinking.
-4. Before ending: update `GTM-STATE.md`, list what's ready for audit, name the single next action.
+3. Before ending: update `GTM-STATE.md`, regenerate `.gtm/CANVAS.html`, note what's ready for audit.
+4. End with the handoff contract below. Nothing comes after it.
+
+## The handoff contract (how every session ends)
+
+Every session ends with a block titled **"Your next moves"**. The test it must pass: the human never has to ask *"ok, but how?"* — if they would, the handoff failed.
+
+1. **Max 3 items, numbered, priority order.** Each item is fully self-contained:
+   - **Do:** one imperative sentence naming the concrete action and the concrete person/place ("Send Alice this Nostr DM", not "hold the warm conversations").
+   - **With:** the exact material pasted inline — the literal message to send, the 3 questions to ask, the step-by-step. Never point at "the prepared scripts"; include the script.
+   - **Then:** how to hand the result back and what happens next ("paste her raw reply here — I log it in COMMITMENTS.md and prep the follow-up").
+2. **Decisions are questions, never status lines.** Do not write "still open: X" or "unconfirmed: Y". Ask directly, recommend a default, and state the literal reply that resolves it: *"Traction goal — I propose 10 activated strangers by 2026-11-15. Reply 'ok' to lock it, or give a different number/date."* One open decision maximum per session-end; park the rest in state.
+3. **Offer to do it together, now.** Any item the human is likely to stall on (first outreach message, an interview, a launch post) gets a live option: *"or we do it right now — I play the prospect and you practice the opener"* / *"tell me two facts about her and we write the DM together in 2 minutes."*
+4. Nothing after the block: no "let me know if…", no unranked option lists, no trailing summaries.
 
 ## Ecosystem
 

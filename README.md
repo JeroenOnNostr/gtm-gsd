@@ -65,7 +65,7 @@ Model guidance: written for frontier-class models but contains no model-specific
 
 1. `mkdir .gtm && cp gtm/templates/GTM-STATE.md .gtm/GTM-STATE.md`; fill in the header block (5 minutes). All phase artifacts accumulate in `.gtm/` — one portable folder holding the whole GTM history, plus a generated `CANVAS.html` one-page overview. **Gitignore `.gtm/` if your repo is public** (it will contain real names, quotes, and pipeline data).
 2. Tell your agent: *"Read gtm/SYSTEM.md and .gtm/GTM-STATE.md. Run the current phase."*
-3. The agent routes to the right phase skill, produces the artifacts, and stops at every human-action checkpoint and approval gate.
+3. The agent routes to the right phase skill, produces the artifacts, and stops at every human-action checkpoint and approval gate. Every session ends with a **"Your next moves"** block: at most 3 fully self-contained actions (the literal message to send, the exact questions to ask, how to hand results back) and direct questions with defaults instead of "still open" status lines — you should never have to ask "ok, but how?".
 4. Exit a phase only when `skills/audit-gate.md` — run fresh — says SHIP.
 
 ## Layout
