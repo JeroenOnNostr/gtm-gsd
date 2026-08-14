@@ -49,11 +49,28 @@ Three standing rules enforced everywhere (see `SYSTEM.md`):
 
 ## Install
 
-The system is a directory of markdown. "Installing" means: get `SYSTEM.md` into your agent's system context and let it read the rest on demand.
+The system is a directory of markdown. "Installing" means: get the directory into your project and point your agent at `SYSTEM.md`.
+
+**Fastest path — paste this into any capable agent session opened at your project root:**
+
+```
+Install GTM from https://github.com/JeroenOnNostr/gtm :
+1. Run: git clone --depth 1 https://github.com/JeroenOnNostr/gtm.git gtm && rm -rf gtm/.git
+2. Run: mkdir -p .gtm && cp gtm/templates/GTM-STATE.md .gtm/GTM-STATE.md
+3. If this project's repo is public, add `.gtm/` to .gitignore (it will hold real
+   names, verbatim quotes, and sales-pipeline data that must not be published).
+4. Read gtm/SYSTEM.md, then fill the header block of .gtm/GTM-STATE.md by
+   interviewing me.
+5. Finish by telling me the current phase and my next moves.
+```
+
+Step 1 vendors GTM into the project (MIT — committing it is fine). A different directory name or location works too; just use that path in every prompt below.
+
+Per-harness wiring:
 
 | Harness | How |
 |---|---|
-| **Claude Code** | Copy `gtm/` into the project. Add one line to `CLAUDE.md`: `For marketing/GTM work, read gtm/SYSTEM.md first and follow it.` Optionally symlink `skills/` entries into `.claude/skills/` (each file works as a skill body). |
+| **Claude Code** | Add one line to the project's `CLAUDE.md`: `For marketing/GTM work, read gtm/SYSTEM.md first and follow it.` That is all that's required — the agent loads phase skills by path. (Optional: wrap a phase skill as a native slash-skill by creating `.claude/skills/gtm-<name>/SKILL.md` with a `description:` frontmatter whose body says "Read and follow gtm/skills/<name>.md" — a bare symlinked `.md` will NOT register as a skill.) |
 | **Cursor / Codex / any repo-reading agent** | Copy the directory into the repo; point rules/AGENTS.md at `SYSTEM.md` the same way. |
 | **Hermes-style agent (SOUL.md + skill library)** | Append `SYSTEM.md` to the agent's SOUL; drop `skills/*.md` into its skill library; put `templates/` where the agent keeps working files. |
 | **OpenCLAW / gateway agent teams** | `SYSTEM.md` is the team's system prompt; assign `skills/audit-gate.md` to a *different* agent than the one doing the phase work (the separation is the point). |
@@ -61,12 +78,39 @@ The system is a directory of markdown. "Installing" means: get `SYSTEM.md` into 
 
 Model guidance: written for frontier-class models but contains no model-specific syntax. Weaker models: run one phase per session and lean harder on the templates.
 
-## Quickstart
+## Quickstart: the three prompts
 
-1. `mkdir .gtm && cp gtm/templates/GTM-STATE.md .gtm/GTM-STATE.md`; fill in the header block (5 minutes). All phase artifacts accumulate in `.gtm/` — one portable folder holding the whole GTM history, plus a generated `CANVAS.html` one-page overview. **Gitignore `.gtm/` if your repo is public** (it will contain real names, quotes, and pipeline data).
-2. Tell your agent: *"Read gtm/SYSTEM.md and .gtm/GTM-STATE.md. Run the current phase."*
-3. The agent routes to the right phase skill, produces the artifacts, and stops at every human-action checkpoint and approval gate. Every session ends with a **"Your next moves"** block: at most 3 fully self-contained actions (the literal message to send, the exact questions to ask, how to hand results back) and direct questions with defaults instead of "still open" status lines — you should never have to ask "ok, but how?".
-4. Exit a phase only when `skills/audit-gate.md` — run fresh — says SHIP.
+After install, everything runs on three prompts. All phase artifacts accumulate in `.gtm/` — one portable folder holding the whole GTM history, plus a generated `CANVAS.html` one-page overview.
+
+**1. Work session** — the default; run it whenever you have GTM time:
+
+```
+Read gtm/SYSTEM.md and .gtm/GTM-STATE.md. Run the current phase.
+```
+
+The agent routes to the right phase skill, produces the artifacts, and stops at every human-action checkpoint and approval gate. Every session ends with a **"Your next moves"** block: at most 3 fully self-contained actions (the literal message to send, the exact questions to ask, how to hand results back) and direct questions with defaults instead of "still open" status lines — you should never have to ask "ok, but how?".
+
+**2. Audit** — in a **fresh session or a different agent** than the one that did the work (this separation is the core quality mechanism; do not skip it):
+
+```
+Read gtm/skills/audit-gate.md and .gtm/GTM-STATE.md. Audit the current phase's
+artifacts against its exit gate. You did not write them.
+```
+
+A phase advances only on a SHIP verdict.
+
+**3. Weekly review** — from Phase 3 onward, ~30 minutes:
+
+```
+Read gtm/SYSTEM.md and .gtm/GTM-STATE.md. Prepare the weekly review.
+```
+
+### Verify the install (agent-checkable)
+
+- [ ] `gtm/SYSTEM.md` is readable from the project root (or your chosen path).
+- [ ] `.gtm/GTM-STATE.md` exists with the header filled: current phase set, project facts and human constraints noted.
+- [ ] Public repo → `git check-ignore -q .gtm/GTM-STATE.md` succeeds (the folder is ignored).
+- [ ] Ask the agent *"where are we and what's next?"* — it should answer from the state file alone and end with a "Your next moves" block.
 
 ## Layout
 
